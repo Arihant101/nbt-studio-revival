@@ -1,5 +1,11 @@
 # 🎃 NBT Studio Revival
 
+[![Vercel](https://img.shields.io/badge/Vercel-live-000000?logo=vercel&logoColor=white)](https://nbt-studio-revival.vercel.app/) ![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6?logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-tested-6E9F18?logo=vitest&logoColor=white) ![Kiroween](https://img.shields.io/badge/Kiroween-2026-FF6B00) ![License](https://img.shields.io/badge/License-MIT-yellow)
+
+<p align="center">
+  <img src="docs/screenshot.png" width="90%" alt="NBT Studio Revival with the sample file loaded in the tree editor">
+</p>
+
 NBT Studio, the beloved Minecraft NBT editor, died. We dug it up and put it in your browser.
 
 Built with [Kiro](https://kiro.dev) for **Kiroween 2026** — entered in the **Resurrection** category (reviving the unmaintained NBT Studio desktop app) and the **Costume Contest** category (the spooky theme).
